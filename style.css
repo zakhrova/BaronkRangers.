@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+}
+
+nav {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    background: #ffffff;
+    z-index: 100;
+}
+
+.wrapper {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 50px;
+    font-weight: 800;
+    font-family: serif;
+    color: #301055;
+    text-shadow: 2px 2px 4px #8182bb;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu ul li a {
+    color: #301055;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+.menu ul li a:hover {
+    background-color: thistle;
+    color: white;
+}
+.colom {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    color: #301055;
+    text-shadow: 1px 1px 2px #8182bb;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 40px 80px;
+}
+
+.hero-img {
+    width: 400px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    justify-content: left;
+}
+h2 {
+    font-size: 36px;
+    font-weight: 700;
+}
+.subtitle {
+    font-size: 20px;
+    font-weight: 500;
+    color: #301055;
+    border-bottom: #8182bb 3px solid;
+
+}
+.tagline {
+    font-size: 18px;
+    font-style: italic;
+    color: #555555;
+}
+a.tbl-ungu {
+    display: inline-block;
+    background-color: #8182bb;
+    color: white;
+    padding: 14px 32px;   
+    font-size: 16px;      
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+a.tbl-ungu:hover {
+    background-color: #301055;
+    box-shadow: 0 4px 15px rgba(123, 111, 214, 0.4);
+}
+@media (max-width: 768px) {
+    #home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-img {
+        width: 300px;
+    }
+}
+.welcome {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #8182bb;
+    text-shadow: 1px 1px 2px #301055;
+    font-family: inherit;
+}
+
+.experience {
+    font-size: 20px;
+    color: #555555;
+    font-family: inherit;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+.experience-img  {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.1);
+}
